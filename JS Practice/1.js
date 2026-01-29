@@ -14,3 +14,5 @@ function scopeExample() {
     console.log(c);
     console.log(x);
 }
+
+scopeExample();
